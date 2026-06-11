@@ -3,7 +3,7 @@
 ## Overview
 A microscopic traffic simulation of a real signalized intersection in Poznań, Poland, 
 built with PTV VISSIM as the final project for the Traffic and Transportation Modelling 
-course — IT4SSM Master's program, INSA Hauts-de-France (2025–2026).
+course.
 
 ## Intersection & Model Details
 | Parameter | Value |
@@ -47,4 +47,3 @@ course — IT4SSM Master's program, INSA Hauts-de-France (2025–2026).
 
 ## Context
 Academic project · Traffic and Transportation Modelling  
-Master IT4SSM · INSA Hauts-de-France · 2025–2026
